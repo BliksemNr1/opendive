@@ -511,6 +511,7 @@
   "{count} replanned": "{count}건 재계획",
   "{count} skipped": "{count}건 건너뜀",
   "{count} tokens": "{count} 토큰",
+  "{status} · {count} step": "{status} · {count}단계",
   "{status} · {count} steps": "{status} · {count}단계",
   "{sent}/{total} sent": "{sent}/{total} 전송됨",
   " (incl. {ms} ms preparation and approval)": " (준비 및 승인 {ms} ms 포함)",

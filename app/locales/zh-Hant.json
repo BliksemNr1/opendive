@@ -511,6 +511,7 @@
   "{count} replanned": "{count} 次重規劃",
   "{count} skipped": "{count} 項已略過",
   "{count} tokens": "{count} 個 token",
+  "{status} · {count} step": "{status} · {count} 步",
   "{status} · {count} steps": "{status} · {count} 步",
   "{sent}/{total} sent": "已傳送 {sent}/{total}",
   " (incl. {ms} ms preparation and approval)": "（含 {ms} 毫秒準備與核准）",
