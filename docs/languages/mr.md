@@ -121,19 +121,11 @@ ChatGPT साठी **Sign in** किंवा `codex login` वापरा. 
 - **MonstarX Studio.** Mac किंवा Windows वरील Studio मध्ये चित्र घेणारे मॉडेल लोड करा. नेटवर्क शेअरिंग बंद करून स्थानिक API `8080` पोर्टवर ठेवा. OpenDive मध्ये **MonstarX Studio**, **Refresh**, मग सेव्ह करा. Studio 0.6.0 मध्ये चित्रांसाठी **Memory Saver** बंद करा.
 - **Whisper.** खालील आज्ञांसाठी Node.js 22.18+ किंवा 24, CMake, C++ साधने, curl व tar लागतात. बहुभाषी `base` 148 MB आहे. सेटअपला `--small` जोडल्यास 488 MB येते. सर्व्हर सुरू करून **Refresh** दाबा आणि **Whisper ready** पहा. लिप्यंतरण अंगभूत आज्ञेशी जुळल्यास चित्र आणि व्हिजन मॉडेल वगळले जाते. Whisper चुकीचे ऐकू शकते, **Stop** दाबण्यासाठी तयार रहा.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** खालील आज्ञा Studio स्रोत फोल्डरमध्ये चालवा. मॉडेल सुमारे 6.8 GB आहे. **MiniCPM Live** निवडून स्क्रीनबद्दल मजकुरात उत्तर मिळवा. शांततेतही प्रत्येक सेकंदाला आवाज आणि एक JPEG स्थानिक सर्व्हरवर जातो. डेस्कटॉप चालवायला व्हिजन मॉडेल व Whisper निवडा. **Stop** सत्र बंद करते, `--memory-saver` असल्यास मॉडेल मुक्त होते. <kbd>Ctrl</kbd> + <kbd>C</kbd> ने सर्व्हर थांबवा.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

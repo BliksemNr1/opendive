@@ -128,19 +128,11 @@ Shyira imfunguzo muri **Settings → Connection** cyangwa uzishyire mu mpindurag
 
 Moderi zimaze kumanurwa zikora nta interineti. Ongeraho ijwi muri Ollama, Studio cyangwa Vercel ukoresheje Whisper yo muri kode ya Studio. Hakenewe Node.js 22.18+ cyangwa 24, CMake, C++, curl na tar. Uburyo bukurikira bumanura `base` y’indimi nyinshi (148 MB). Ongeraho `--small` ku itegeko ryo gushyiramo kuri 488 MB. Seriveri ikomeze gukora, ukande **Refresh** urebe **Whisper ready**. Itegeko ryumviswe neza rikora ritanyuze muri moderi y’amashusho. Niba Whisper itumva ururimi rwawe, andika cyangwa uhitemo moderi y’ijwi irwumva.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** ikoresha MiniCPM-o 4.5 kuri mudasobwa, hafi 6.8 GB. Yakira ijwi n’ifoto buri segonda no mu gihe ucecetse, igasubiza yandika. Gukanda no kwandika n’ijwi bisaba moderi y’amashusho na Whisper. Koresha amabwiriza akurikira uri mu bubiko bwa Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

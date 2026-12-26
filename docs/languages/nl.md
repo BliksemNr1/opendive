@@ -146,21 +146,13 @@ Download eerst de modelbestanden. Lokale diensten lopen afzonderlijk van OpenDiv
 - **MonstarX Studio** — Laad op de Mac of Windows een beeldmodel zoals Qwen4 35B-A3B in 4 bits in MonstarX Studio. Laat delen via het netwerk uitgeschakeld. Kies **Refresh** in OpenDive na een modelwissel. Zet in Studio 0.6.0 **Memory Saver** uit om afbeeldingen te gebruiken. `127.0.0.1:8080`
 - **Whisper** — De opdrachten hieronder bouwen whisper.cpp en downloaden het meertalige model `base` (148 MB). Het model `small` is 488 MB groot. Je hebt Node.js 22.18 of nieuwer, CMake, C++-gereedschap, curl en tar nodig. De server is getest op Apple Silicon. De hulpservers voor Windows en Linux moeten nog worden getest. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Laat de server draaien. Kies Ollama, MonstarX Studio of Vercel AI Gateway in **Settings → Connection** en klik op **Refresh**. Controleer of **Whisper ready** verschijnt. Geef toegang tot de microfoon en probeer een scrolopdracht. Als het transcript overeenkomt met een ingebouwde opdracht, slaat OpenDive de schermafbeelding en het beeldmodel over. `npm run setup:opensky -- whisper --small`
+Laat de server draaien. Kies Ollama, MonstarX Studio of Vercel AI Gateway in **Settings → Connection** en klik op **Refresh**. Controleer of **Whisper ready** verschijnt. Geef toegang tot de microfoon en probeer een scrolopdracht. Als het transcript overeenkomt met een ingebouwde opdracht, slaat OpenDive de schermafbeelding en het beeldmodel over. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Voer de volgende opdrachten uit in de gekloonde Studio-repository. De modelbestanden zijn samen ongeveer 6,8 GB. Kies **MiniCPM Live** en klik op **Start listening**. De server ontvangt telkens één seconde audio en één JPEG, ook tijdens stilte. Het antwoord verschijnt als tekst. **Stop** beëindigt de sessie en haalt het model uit het geheugen in **Memory Saver**. Stop de server in de terminal met <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

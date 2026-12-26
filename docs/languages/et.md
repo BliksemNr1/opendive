@@ -146,21 +146,13 @@ ollama pull qwen3-vl:2b-instruct
 
 **Whisper**. Mitmekeelne `base` (148 MB) vajab tööriistu Node.js 24, CMake, C++, curl ja tar. Katsetasin Studio skripte Apple Siliconil. Windowsi ja Linuxi jaoks mõeldud abiservereid tuleb veel testida.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 Jäta server tööle. Vajuta **Refresh** ja kontrolli, et näed teadet **Whisper ready**. Kohaliku käsu tuvastamisel mudelile ekraanipilti ei saadeta. [Whisper](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live**. Käivita Studio kaustas MiniCPM-o 4.5 ilma Whisperi või teise mudelita. See vastab küsimustele ekraani kohta. Klõpsamiseks ja tippimiseks häälega kasuta nägemismudelit koos Whisperiga.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [MiniCPM Live](../local.md#minicpm-live)
 

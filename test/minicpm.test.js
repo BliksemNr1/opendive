@@ -3,10 +3,9 @@ const assert = require("node:assert/strict");
 const { EventEmitter } = require("node:events");
 const { setImmediate: tick } = require("node:timers/promises");
 const MiniCPM = require("../app/minicpm");
+const liveHealth = require("./fixtures/minicpm-health.json");
 
 const ok = (data) => ({ ok: true, json: async () => data });
-const liveHealth = () =>
-  ok({ status: "ok", engine: "comni", opensky_local: true });
 
 class Socket extends EventEmitter {
   sent = [];
@@ -35,7 +34,7 @@ async function connected() {
       error: (text) => errors.push(text),
     },
     Socket,
-    async () => liveHealth(),
+    async () => ok(liveHealth),
   );
   const ready = client.voiceReady();
   await tick();

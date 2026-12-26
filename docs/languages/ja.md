@@ -121,19 +121,11 @@ ChatGPT は **Sign in** または `codex login` で接続します。Codex を�
 - **MonstarX Studio.** Mac または Windows の Studio で画像対応モデルを読み込みます。ネットワーク共有を切り、ポート `8080` のローカル API を使います。OpenDive で **MonstarX Studio → Refresh** を選んで保存します。Studio 0.6.0 で画像を使うには **Memory Saver** を切ります。
 - **Whisper.** 下のコマンドには Node.js 22.18+ または 24、CMake、C++ ツールチェーン、curl、tar が必要です。多言語 `base` は 148 MB で、`--small` を追加すると 488 MB のモデルを取得します。**Refresh** で **Whisper ready** を確認します。短い発話を文字起こしした結果が組み込みコマンドと一致すると、画像を取得せずモデルの呼び出しも省略します。認識違いで意図しない操作が実行される可能性があるため、**Stop** を使える状態で試してください。
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** 下のコマンドを Studio のソースフォルダーで実行します。約 6.8 GB のモデルを取得します。OpenDive で **MiniCPM Live** を選び、画面上の色などを質問できます。無音でも 1 秒ごとに音声と JPEG をローカルに送ります。返答は文字で、デスクトップの操作には画像対応モデルと Whisper を使います。**Stop** はセッションを閉じ、`--memory-saver` の場合はモデルを解放します。サーバーは <kbd>Ctrl</kbd> + <kbd>C</kbd> で終了します。
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

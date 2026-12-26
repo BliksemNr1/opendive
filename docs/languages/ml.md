@@ -121,19 +121,11 @@ ChatGPT-യ്ക്ക് **Sign in** അല്ലെങ്കിൽ `codex log
 - **MonstarX Studio.** Mac അല്ലെങ്കിൽ Windows-ലെ Studio-യിൽ ചിത്രം സ്വീകരിക്കുന്ന മോഡൽ ലോഡ് ചെയ്യുക. നെറ്റ്‌വർക്ക് പങ്കിടൽ ഓഫ് ചെയ്ത് ലോക്കൽ API പോർട്ട് `8080` നിലനിർത്തുക. OpenDive-യിൽ **MonstarX Studio** തിരഞ്ഞെടുത്ത് **Refresh** അമർത്തി സേവ് ചെയ്യുക. Studio 0.6.0-ൽ ചിത്രത്തിന് **Memory Saver** ഓഫ് ചെയ്യുക.
 - **Whisper.** താഴെയുള്ള കമാൻഡുകൾക്ക് Node.js 22.18+ അല്ലെങ്കിൽ 24, CMake, C++ ഉപകരണങ്ങൾ, curl, tar വേണം. ബഹുഭാഷാ `base` മോഡൽ 148 MB ആണ്. സെറ്റപ്പിൽ `--small` ചേർത്താൽ 488 MB മോഡൽ കിട്ടും. സെർവർ പ്രവർത്തിപ്പിച്ച് **Refresh** അമർത്തി **Whisper ready** നോക്കുക. തിരിച്ചറിഞ്ഞ വാചകം ഉൾപ്പെടുത്തിയ കമാൻഡുമായി പൊരുത്തപ്പെട്ടാൽ സ്ക്രീൻഷോട്ടോ വിഷൻ മോഡലോ വേണ്ട. Whisper തെറ്റായി കേൾക്കാം, **Stop** അമർത്താൻ തയ്യാറായിരിക്കുക.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Studio സോഴ്സ് ഫോൾഡറിൽ താഴെയുള്ള കമാൻഡുകൾ പ്രവർത്തിപ്പിക്കുക. മോഡൽ ഏകദേശം 6.8 GB ആണ്. **MiniCPM Live** തിരഞ്ഞെടുത്ത് സ്ക്രീനിനെക്കുറിച്ച് എഴുത്തിൽ മറുപടി നേടുക. നിശ്ശബ്ദതയിലും ഓരോ സെക്കൻഡിലും ഓഡിയോയും JPEG-യും പ്രാദേശിക സെർവറിലേക്ക് പോകും. ഡെസ്ക്ടോപ്പ് നിയന്ത്രണത്തിന് വിഷൻ മോഡലും Whisper-ഉം ഉപയോഗിക്കുക. **Stop** സെഷൻ അടയ്ക്കും, `--memory-saver` ഉപയോഗിച്ചാൽ മോഡൽ മെമ്മറിയിൽനിന്ന് മാറ്റും. <kbd>Ctrl</kbd> + <kbd>C</kbd> വഴി സെർവർ നിർത്തുക.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

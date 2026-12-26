@@ -146,21 +146,13 @@ Ladda ner modellfilerna först. Lokala tjänster körs separat från OpenDive oc
 - **MonstarX Studio** — Läs in en modell som stöder bilder, exempelvis 4-bitars Qwen4 35B-A3B, i MonstarX Studio på Mac eller Windows. Låt nätverksdelningen vara avstängd. Välj **Refresh** i OpenDive när du byter modell. Stäng av **Memory Saver** i Studio 0.6.0 för att använda bilder. `127.0.0.1:8080`
 - **Whisper** — Kommandona nedan bygger whisper.cpp och laddar ned den flerspråkiga modellen `base` (148 MB). Modellen `small` tar 488 MB. Du behöver Node.js 22.18 eller senare, CMake, C++-verktyg, curl och tar. Servern har testats på Apple Silicon. Hjälpservrarna för Windows och Linux behöver fortfarande testas. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Låt servern fortsätta köra. Välj Ollama, MonstarX Studio eller Vercel AI Gateway i **Settings → Connection** och välj **Refresh**. Kontrollera att **Whisper ready** visas. Tillåt mikrofonen och prova ett rullningskommando. Om transkriptionen matchar ett inbyggt kommando hoppar OpenDive över skärmbilden och bildmodellen. `npm run setup:opensky -- whisper --small`
+Låt servern fortsätta köra. Välj Ollama, MonstarX Studio eller Vercel AI Gateway i **Settings → Connection** och välj **Refresh**. Kontrollera att **Whisper ready** visas. Tillåt mikrofonen och prova ett rullningskommando. Om transkriptionen matchar ett inbyggt kommando hoppar OpenDive över skärmbilden och bildmodellen. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Kör kommandona nedan i den klonade Studio-katalogen. Modellfilerna tar omkring 6,8 GB. Välj **MiniCPM Live** och tryck på **Start listening**. Servern tar emot en sekund ljud och en JPEG-bild i taget, även under tystnad. Svaret visas som text. **Stop** stänger sessionen och frigör modellen ur minnet i **Memory Saver**. Stoppa servern i terminalen med <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

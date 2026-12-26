@@ -146,21 +146,13 @@
 - **MonstarX Studio** — Σε Mac ή Windows, φορτώστε στο MonstarX Studio μοντέλο εικόνας όπως το Qwen4 35B-A3B 4-bit. Αφήστε απενεργοποιημένη την κοινή χρήση δικτύου. Όταν αλλάξετε μοντέλο, πατήστε **Refresh** στο OpenDive. Στο Studio 0.6.0, απενεργοποιήστε το **Memory Saver** για εικόνες. `127.0.0.1:8080`
 - **Whisper** — Οι ακόλουθες εντολές μεταγλωττίζουν το whisper.cpp και κατεβάζουν το πολύγλωσσο μοντέλο `base` (148 MB). Το `small` έχει μέγεθος 488 MB. Χρειάζονται Node.js 22.18 ή νεότερο, CMake, εργαλεία C++, curl και tar. Ο διακομιστής έχει δοκιμαστεί σε Apple Silicon. Οι βοηθητικοί διακομιστές για Windows και Linux χρειάζονται ακόμη δοκιμές. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Αφήστε τον διακομιστή να εκτελείται. Στο **Settings → Connection**, επιλέξτε Ollama, MonstarX Studio ή Vercel AI Gateway και πατήστε **Refresh**. Ελέγξτε ότι εμφανίζεται **Whisper ready**. Δώστε άδεια στο μικρόφωνο και δοκιμάστε μια εντολή κύλισης. Όταν η μεταγραφή ταιριάζει με ενσωματωμένη εντολή, παραλείπονται το στιγμιότυπο και το μοντέλο εικόνας. `npm run setup:opensky -- whisper --small`
+Αφήστε τον διακομιστή να εκτελείται. Στο **Settings → Connection**, επιλέξτε Ollama, MonstarX Studio ή Vercel AI Gateway και πατήστε **Refresh**. Ελέγξτε ότι εμφανίζεται **Whisper ready**. Δώστε άδεια στο μικρόφωνο και δοκιμάστε μια εντολή κύλισης. Όταν η μεταγραφή ταιριάζει με ενσωματωμένη εντολή, παραλείπονται το στιγμιότυπο και το μοντέλο εικόνας. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Εκτελέστε τις παρακάτω εντολές μέσα στο κλωνοποιημένο αποθετήριο του Studio. Τα αρχεία του μοντέλου καταλαμβάνουν περίπου 6,8 GB. Επιλέξτε **MiniCPM Live** και πατήστε **Start listening**. Ο διακομιστής λαμβάνει ένα δευτερόλεπτο ήχου και ένα JPEG κάθε φορά, ακόμη και στη σιωπή. Απαντά με κείμενο. Το **Stop** κλείνει τη συνεδρία και αποδεσμεύει το μοντέλο στη λειτουργία **Memory Saver**. Τερματίστε τον διακομιστή στο τερματικό με <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

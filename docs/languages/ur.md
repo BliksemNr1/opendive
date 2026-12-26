@@ -128,19 +128,11 @@
 
 ماڈل ڈاؤن لوڈ کے بعد مقامی راستے آف لائن چل سکتے ہیں۔ Ollama، Studio یا Vercel میں آواز کے لیے Studio کے سورس سے Whisper چلائیں۔ Node.js 22.18+ یا 24، CMake، C++ ٹولز، curl اور tar درکار ہیں۔ سیٹ اپ کثیر لسانی `base` (148 MB) لاتا ہے۔ 488 MB ماڈل کے لیے سیٹ اپ میں `--small` شامل کریں۔ سرور چلاتے رہیں اور **Refresh** کے بعد **Whisper ready** دیکھیں۔ ٹھیک پہچانا گیا مقامی حکم بصری ماڈل کو نہیں بھیجا جاتا۔
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** مقامی MiniCPM-o 4.5 سرور استعمال کرتا ہے۔ ماڈل تقریباً 6.8 GB ہے۔ خاموشی میں بھی ہر سیکنڈ آواز اور ایک تصویر لیتا ہے۔ جوابات متن میں ہیں۔ آواز سے کلک اور ٹائپ کے لیے بصری ماڈل کے ساتھ Whisper استعمال کریں۔ درج ذیل احکامات Studio فولڈر میں چلائیں اور **MiniCPM Live** پر بٹن کا رنگ پوچھیں۔
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

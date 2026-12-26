@@ -146,21 +146,13 @@ Descarregue os ficheiros do modelo primeiro. Os serviços locais funcionam separ
 - **MonstarX Studio** — No Mac ou no Windows, carrega no MonstarX Studio um modelo que aceite imagens, como Qwen4 35B-A3B de 4 bits. Mantém a partilha na rede desativada. Quando mudares de modelo, seleciona **Refresh** no OpenDive. No Studio 0.6.0, desativa **Memory Saver** para usar imagens. `127.0.0.1:8080`
 - **Whisper** — Os comandos abaixo compilam o whisper.cpp e descarregam o modelo multilingue `base` (148 MB). O modelo `small` ocupa 488 MB. É necessário Node.js 22.18 ou posterior, CMake, ferramentas C++, curl e tar. O servidor foi testado em Apple Silicon. As versões para Windows e Linux ainda precisam de mais testes. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Mantém o servidor em execução. Em **Settings → Connection**, escolhe Ollama, MonstarX Studio ou Vercel AI Gateway e seleciona **Refresh**. Confirma que aparece **Whisper ready**. Permite o acesso ao microfone e experimenta um comando de deslocamento. Quando a transcrição coincide com um comando integrado, o OpenDive executa-o sem captura de ecrã nem modelo de imagem. `npm run setup:opensky -- whisper --small`
+Mantém o servidor em execução. Em **Settings → Connection**, escolhe Ollama, MonstarX Studio ou Vercel AI Gateway e seleciona **Refresh**. Confirma que aparece **Whisper ready**. Permite o acesso ao microfone e experimenta um comando de deslocamento. Quando a transcrição coincide com um comando integrado, o OpenDive executa-o sem captura de ecrã nem modelo de imagem. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Executa estes comandos no repositório do Studio que clonaste. Os ficheiros do modelo ocupam cerca de 6,8 GB. Escolhe **MiniCPM Live** e seleciona **Start listening**. O servidor recebe um segundo de áudio e um JPEG de cada vez, mesmo em silêncio. A resposta é em texto. **Stop** encerra a sessão e liberta o modelo da memória em **Memory Saver**. Para o servidor no terminal com <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

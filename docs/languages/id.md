@@ -121,19 +121,11 @@ Untuk ChatGPT, pilih **Sign in** atau jalankan `codex login`. Codex tetap siaga.
 - **MonstarX Studio.** Muat model dengan dukungan gambar di Studio untuk Mac atau Windows. Matikan berbagi lewat jaringan dan gunakan API lokal pada port `8080`. Pilih **MonstarX Studio**, klik **Refresh**, dan simpan. Di Studio 0.6.0, matikan **Memory Saver** untuk gambar.
 - **Whisper.** Perintah berikut memerlukan Node.js 22.18+ atau 24, CMake, perangkat C++, curl, dan tar. Model multibahasa `base` berukuran 148 MB. Tambahkan `--small` pada setup untuk model 488 MB. Jalankan layanan, klik **Refresh**, dan periksa **Whisper ready**. Transkrip yang tepat cocok dengan perintah bawaan berjalan tanpa gambar dan model visi. Tetap siap menekan **Stop** karena Whisper dapat salah dengar.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Jalankan perintah ini dari folder sumber Studio. Modelnya sekitar 6.8 GB. Pilih **MiniCPM Live** untuk bertanya tentang layar dan mendapatkan balasan teks. Satu detik audio dan satu JPEG masuk ke server lokal setiap kali, termasuk saat hening. Gunakan model visi dan Whisper untuk tindakan. **Stop** menutup sesi dan melepas model dengan `--memory-saver`. Hentikan server dengan <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

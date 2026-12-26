@@ -146,21 +146,13 @@ ollama pull qwen3-vl:2b-instruct
 
 **Whisper**. Daudzvalodu modelim `base` (148 MB) vajag Node.js 24, CMake, C++ rīkus, curl un tar. Studio skriptus pārbaudīju Apple Silicon datorā. Palīgserveri vēl jāpārbauda operētājsistēmās Windows un Linux.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 Atstājiet serveri ieslēgtu. Nospiediet **Refresh** un pārbaudiet, vai redzams **Whisper ready**. Atpazīstot vietēju komandu, ekrānuzņēmums modelim netiek sūtīts. [Whisper](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live**. Studio mapē palaidiet MiniCPM-o 4.5 bez Whisper un otra modeļa. Tas atbild uz jautājumiem par ekrānu. Lai ar balsi klikšķinātu vai rakstītu, izvēlieties attēlu modeli ar Whisper.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [MiniCPM Live](../local.md#minicpm-live)
 

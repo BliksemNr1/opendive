@@ -128,19 +128,11 @@ Anahtarları **Settings → Connection** altında girin veya uygulamayı başlat
 
 Modelleri indirdikten sonra yerel seçenekler çevrimdışı çalışabilir. Ollama, Studio veya Vercel ile ses için Studio deposundaki Whisper yardımcısını kurun. Node.js 22.18+ ya da 24, CMake, bir C++ araç zinciri, curl ve tar gerekir. Kurulum whisper.cpp ve çok dilli `base` modelini (148 MB) hazırlar. 488 MB’lık model için kurulum komutuna `--small` ekleyin. Sunucuyu açık bırakın ve **Refresh** sonrasında **Whisper ready** ibaresini arayın. Tam eşleşen yerel komutlar görüntü modeline gitmez. Whisper’da dil kodu bulunmuyorsa metinle devam edin veya dilinizi destekleyen ses modeline geçin.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** yaklaşık 6.8 GB’lık MiniCPM-o 4.5 modelini yerelde çalıştırır. Sessizlikte de her saniye bir ekran görüntüsü ve ses alır. Yalnızca metinle yanıt verir. Sesle tıklama ve yazma için bir görüntü modeliyle Whisper kullanın. Aşağıdaki komutları Studio deposunda çalıştırın. **MiniCPM Live** seçeneğini seçip “Düğme şimdi ne renk?” diye deneyin.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

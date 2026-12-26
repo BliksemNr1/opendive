@@ -128,19 +128,11 @@ Furayaasha geli **Settings → Connection** ama deji doorsoomaha ku habboon ka h
 
 Moodeellada la soo dejiyay waxay ku shaqayn karaan internet la’aan. Si aad cod ugu darto Ollama, Studio ama Vercel, ku rakib Whisper adigoo adeegsanaya koodhka Studio. Waxay u baahan tahay Node.js 22.18+ ama 24, CMake, qalabka C++, curl iyo tar. Rakibiddu waxay keenaysaa `base` afaf badan leh (148 MB). Ku dar `--small` haddii aad rabto moodeelka 488 MB. Seerfarka ha furnaado, riix **Refresh**, raadina **Whisper ready**. Amar gudaha ah oo si sax ah loo aqoonsaday uma baahna moodeel sawir. Afkaagu haddii aanu ku jirin Whisper, qor ama dooro moodeel cod oo fahma.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** wuxuu ku shaqeeyaa seerfarka gudaha ee MiniCPM-o 4.5 (qiyaastii 6.8 GB). Wuxuu helaa cod iyo sawir ilbiriqsi kasta xitaa adigoo aamusan, wuxuuna ku jawaabaa qoraal. Gujinta ama qoraalka codka ku samee moodeel sawir iyo Whisper. Amaradan ka socodsii galka Studio, dooro **MiniCPM Live** oo weydii midabka badhanka.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

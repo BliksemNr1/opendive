@@ -146,21 +146,13 @@ Laita ensin malli tiedostot. Paikalliset palvelut toimivat erikseen OpenDivestä
 - **MonstarX Studio** — Lataa Macin tai Windowsin MonstarX Studiossa kuvamalli, esimerkiksi 4-bittinen Qwen4 35B-A3B. Pidä verkkojako pois käytöstä. Kun vaihdat mallia, valitse OpenDivessä **Refresh**. Poista Studio 0.6.0:ssa **Memory Saver** käytöstä kuvia varten. `127.0.0.1:8080`
 - **Whisper** — Alla olevat komennot kääntävät whisper.cpp:n ja lataavat monikielisen `base`-mallin (148 Mt). `small`-malli vie 488 Mt. Tarvitset vähintään Node.js 22.18:n, CMake- ja C++-työkalut sekä curlin ja tarin. Palvelin on testattu Apple Siliconilla. Apupalvelimia pitää vielä testata Windowsissa ja Linuxissa. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Jätä palvelin käyntiin. Valitse kohdasta **Settings → Connection** Ollama, MonstarX Studio tai Vercel AI Gateway ja paina **Refresh**. Odota, että **Whisper ready** tulee näkyviin. Salli mikrofonin käyttö ja kokeile vierityskomentoa. Jos litterointi vastaa sisäistä komentoa, OpenDive ohittaa kuvakaappauksen ja kuvamallin. `npm run setup:opensky -- whisper --small`
+Jätä palvelin käyntiin. Valitse kohdasta **Settings → Connection** Ollama, MonstarX Studio tai Vercel AI Gateway ja paina **Refresh**. Odota, että **Whisper ready** tulee näkyviin. Salli mikrofonin käyttö ja kokeile vierityskomentoa. Jos litterointi vastaa sisäistä komentoa, OpenDive ohittaa kuvakaappauksen ja kuvamallin. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Suorita seuraavat komennot kloonatussa Studio-repositoriossa. Mallin tiedostot vievät noin 6,8 Gt. Valitse **MiniCPM Live** ja paina **Start listening**. Palvelin saa sekunnin ääntä ja yhden JPEG-kuvan kerrallaan myös hiljaisuudessa. Vastaus on tekstiä. **Stop** päättää istunnon ja vapauttaa mallin muistista **Memory Saver** -tilassa. Pysäytä palvelin päätteessä näppäinyhdistelmällä <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

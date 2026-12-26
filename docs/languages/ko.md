@@ -121,19 +121,11 @@ macOS에서 예시 데이터로 촬영한 화면입니다. 권한 검사는 운�
 - **MonstarX Studio.** Mac이나 Windows의 Studio에 이미지 입력을 지원하는 모델을 올립니다. 네트워크 공유를 끄고 로컬 API 포트 `8080`을 사용합니다. OpenDive에서 **MonstarX Studio**를 선택하고 **Refresh**를 누른 뒤 저장합니다. Studio 0.6.0에서 이미지를 쓰려면 **Memory Saver**를 꺼야 합니다.
 - **Whisper.** 아래 명령에는 Node.js 22.18+ 또는 24, CMake, C++ 도구 체인, curl, tar가 필요합니다. 다국어 `base` 모델은 148 MB이며 설치에 `--small`을 추가하면 488 MB 모델을 받습니다. 서버를 켜고 **Refresh**를 눌러 **Whisper ready**를 확인합니다. 받아쓴 문장이 내장 명령과 일치하면 스크린샷과 시각 모델 호출을 생략합니다. 잘못 인식한 명령이 실행될 수 있으니 **Stop**을 누를 수 있도록 가까이에서 시험하세요.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Studio 소스 폴더에서 아래 명령을 실행합니다. 모델 파일은 약 6.8 GB입니다. OpenDive에서 **MiniCPM Live**를 고르면 변하는 화면에 대해 질문하고 텍스트로 답변을 받을 수 있습니다. 침묵 중에도 초마다 음성과 JPEG를 로컬 서버에 보냅니다. 데스크톱을 조작하려면 시각 모델에 Whisper를 연결하세요. **Stop**은 세션을 종료하며 `--memory-saver`를 사용했으면 모델도 해제합니다. 터미널 서버는 <kbd>Ctrl</kbd> + <kbd>C</kbd>로 끝냅니다.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

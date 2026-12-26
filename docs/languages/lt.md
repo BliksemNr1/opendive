@@ -146,21 +146,13 @@ Pirmiausia atsisiųsk modelį. Vietinės paslaugos veikia atskirai nuo "OpenDive
 - **MonstarX Studio** — „Mac“ arba „Windows“ kompiuteryje įkelkite į „MonstarX Studio“ vaizdus palaikantį modelį, pavyzdžiui, 4 bitų „Qwen4 35B-A3B“. Tinklo bendrinimą palikite išjungtą. Pakeitę modelį, „OpenDive“ spustelėkite **Refresh**. „Studio“ 0.6.0 versijoje vaizdams reikia išjungti **Memory Saver**. `127.0.0.1:8080`
 - **Whisper** — Toliau pateiktos komandos sukompiliuoja whisper.cpp ir atsisiunčia daugiakalbį `base` modelį (148 MB). Modelis `small` užima 488 MB. Reikia Node.js 22.18 arba naujesnės versijos, CMake, C++ įrankių, curl ir tar. Serveris išbandytas „Apple Silicon“. Pagalbinius serverius dar reikia išbandyti „Windows“ ir „Linux“ sistemose. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Palikite serverį veikiantį. Skiltyje **Settings → Connection** pasirinkite „Ollama“, „MonstarX Studio“ arba „Vercel AI Gateway“ ir spustelėkite **Refresh**. Palaukite užrašo **Whisper ready**. Suteikite mikrofono leidimą ir išbandykite slinkimo komandą. Jei išrašas atitinka integruotą komandą, ekrano kopija nedaroma ir vaizdo modelis nekviečiamas. `npm run setup:opensky -- whisper --small`
+Palikite serverį veikiantį. Skiltyje **Settings → Connection** pasirinkite „Ollama“, „MonstarX Studio“ arba „Vercel AI Gateway“ ir spustelėkite **Refresh**. Palaukite užrašo **Whisper ready**. Suteikite mikrofono leidimą ir išbandykite slinkimo komandą. Jei išrašas atitinka integruotą komandą, ekrano kopija nedaroma ir vaizdo modelis nekviečiamas. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Šias komandas vykdykite klonuotoje „Studio“ saugykloje. Modelio failai užima apie 6,8 GB. Pasirinkite **MiniCPM Live** ir spustelėkite **Start listening**. Serveris gauna po vieną garso sekundę ir vieną JPEG net tylos metu. Atsakymai rodomi tekstu. **Stop** užbaigia seansą, o **Memory Saver** režimu modelis iškeliamas iš atminties. Sustabdykite serverį terminale paspausdami <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

@@ -128,19 +128,11 @@ Kenya linotlolo ho **Settings → Connection** kapa boleng bo loketseng pele u q
 
 Ka mor’a ho khoasolla mehlala, tse sebetsang k’homphieutheng li ka sebetsa ntle le inthanete. Bakeng sa lentsoe ho Ollama, Studio kapa Vercel sebelisa Whisper ho tsoa khoutung ea Studio. Ho hlokahala Node.js 22.18+ kapa 24, CMake, C++, curl le tar. Ho kenngoa `base` ea lipuo tse ngata (148 MB). Kenya `--small` ha u seta bakeng sa 488 MB. Siea seva se matha, tobetsa **Refresh** ’me u shebe **Whisper ready**. Taelo e tšoanang hantle e sebetsa ntle le mohlala oa litšoantšo. Ha puo e le sieo ho Whisper, thaepa kapa khetha mohlala o utloisisang puo eo.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** e sebelisa seva ea lehae ea MiniCPM-o 4.5 (hoo e ka bang 6.8 GB). E nka molumo le setšoantšo motsotsoana o mong le o mong leha u khutsitse. E araba ka mongolo. Ho tobetsa kapa ho thaepa ka lentsoe, sebelisa mohlala oa litšoantšo le Whisper. Sebelisa litaelo tse latelang ka har’a foldara ea Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

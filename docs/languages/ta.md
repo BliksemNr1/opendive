@@ -121,19 +121,11 @@ ChatGPT க்கு **Sign in** அல்லது `codex login` பயன்�
 - **MonstarX Studio.** Mac அல்லது Windows இல் Studio வில் படம் ஏற்கும் மாதிரியை ஏற்றவும். பிணையப் பகிர்வை நிறுத்தி உள்ளூர் API யை `8080` இல் வைக்கவும். OpenDive இல் **MonstarX Studio**, **Refresh** தேர்ந்தெடுத்து சேமிக்கவும். Studio 0.6.0 இல் படங்களைப் படிக்க **Memory Saver** நிறுத்தவும்.
 - **Whisper.** கீழுள்ள கட்டளைகளுக்கு Node.js 22.18+ அல்லது 24, CMake, C++ கருவிகள், curl, tar தேவை. பன்மொழி `base` 148 MB. நிறுவும்போது `--small` சேர்த்தால் 488 MB மாதிரி வரும். சேவையகத்தை இயக்கி **Refresh** அழுத்தி **Whisper ready** பார்க்கவும். உரை உள்ளமைக்கப்பட்ட கட்டளையோடு பொருந்தினால் படமும் பார்வை மாதிரியும் தேவையில்லை. Whisper தவறாகக் கேட்கலாம், **Stop** அழுத்தத் தயாராக இருங்கள்.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Studio மூலக் கோப்புறையில் கீழுள்ள கட்டளைகளை இயக்கவும். மாதிரி சுமார் 6.8 GB. **MiniCPM Live** தேர்வு செய்து திரையைப் பற்றிக் கேட்டு எழுத்துப் பதில் பெறலாம். அமைதியிலும் ஒவ்வொரு வினாடிக்கும் ஒலியும் ஒரு JPEG உம் உள்ளூர் சேவையகத்திற்குச் செல்கிறது. டெஸ்க்டாப் இயக்க பார்வை மாதிரியுடன் Whisper பயன்படுத்தவும். **Stop** அமர்வை நிறுத்தும், `--memory-saver` பயன்படுத்தினால் மாதிரி நினைவகத்திலிருந்து விடுவிக்கப்படும். சேவையகத்தை <kbd>Ctrl</kbd> + <kbd>C</kbd> மூலம் நிறுத்தவும்.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

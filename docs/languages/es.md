@@ -146,21 +146,13 @@ ollama pull qwen3-vl:2b-instruct
 
 **Whisper**. Para usar el modelo multilingüe `base` (148 MB) necesitas Node.js 24, CMake, herramientas de C++, curl y tar. Probé los asistentes de Studio en Apple Silicon. Las versiones para Windows y Linux aún necesitan más pruebas.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 Deja el servidor en marcha. Pulsa **Refresh** y busca **Whisper ready**. Si se reconoce un comando local, se ejecuta sin enviar la pantalla al modelo. [Whisper](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live**. Desde la carpeta de Studio puedes ejecutar MiniCPM-o 4.5 sin Whisper ni otro modelo. Responde preguntas sobre la pantalla. Para hacer clic o escribir por voz usa un modelo visual con Whisper.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [MiniCPM Live](../local.md#minicpm-live)
 

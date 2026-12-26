@@ -128,19 +128,11 @@ Açarı **Settings → Connection** bölməsində yazın və ya öncədən uyğu
 
 Modellər endikdən sonra yerli seçimlər internetsiz işləyə bilir. Ollama, Studio və ya Vercel ilə səs üçün aşağıdakı Whisper quraşdırmasını edin. Node.js 22.18+ və ya 24, CMake, C++ alətləri, curl və tar lazımdır. Quraşdırma çoxdilli `base` (148 MB) modelini endirir. 488 MB model üçün quraşdırmaya `--small` əlavə edin. Serveri açıq saxlayın, **Refresh** basın və **Whisper ready** yazısını axtarın. Dəqiq yerli əmr görüntü modelinə göndərilmir.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** yerli MiniCPM-o 4.5 serverinə (təxminən 6.8 GB model) qoşulur. Səssizlikdə belə hər saniyə bir ekran şəkli və səs göndərir. Cavablar mətndir. Səslə klik və yazı üçün görüntü modeli ilə Whisper qoşun. Studio qovluğunda aşağıdakı əmrləri icra edin, **MiniCPM Live** seçib düymənin rəngini soruşun.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

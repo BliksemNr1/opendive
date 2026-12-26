@@ -128,19 +128,11 @@ Saka maɓalli a **Settings → Connection** ko sa canjin muhalli da ya dace kafi
 
 Bayan an sauke samfura, za su iya aiki ba intanet. Don murya da Ollama, Studio ko Vercel, kafa Whisper daga lambar Studio. Ana bukatar Node.js 22.18+ ko 24, CMake, C++, curl da tar. Shigarwar tana kawo `base` na harsuna da yawa (148 MB). Ƙara `--small` a umarnin shigarwa don samfurin 488 MB. Bar sabar tana aiki, danna **Refresh**, duba **Whisper ready**. Umarnin cikin kwamfuta da aka gane daidai ba ya kiran samfurin gani. Idan Whisper bai san harshenka ba, rubuta ko zaɓi samfurin murya da ya san shi.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** yana amfani da MiniCPM-o 4.5 a kwamfutarka, kimanin 6.8 GB. Yana karɓar sauti da hoto ɗaya duk daƙiƙa har a shiru. Yana amsawa da rubutu. Don danna ko rubutawa da murya, zaɓi samfurin gani da Whisper. Gudanar da umarnin da ke ƙasa a babban fayil na Studio, zaɓi **MiniCPM Live** kuma tambayi launin maɓalli.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

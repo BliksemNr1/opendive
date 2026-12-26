@@ -128,19 +128,11 @@
 
 אחרי הורדת המודלים אפשר לעבוד במצב לא מקוון. ל־Whisper עם Ollama, Studio או Vercel דרושים Node.js 22.18+ או 24, ‏CMake, כלי C++‎, ‏curl ו־tar. ההתקנה מורידה את `base` הרב־לשוני (148 MB). למודל 488 MB הוסיפו `--small` להתקנה. השאירו את השרת פועל, לחצו **Refresh** ובדקו **Whisper ready**. פקודה מקומית שזוהתה במדויק אינה דורשת מודל ראייה. לשפה שאינה זמינה ב־Whisper אפשר להקליד או לבחור מודל קולי מתאים.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** פועל עם שרת MiniCPM-o 4.5 מקומי וקובצי מודל בהיקף של כ־6.8 GB. הוא מקבל קול ותמונה מדי שנייה גם בשקט ועונה בטקסט. להפעלת לחיצות או הקלדה בקול בחרו מודל ראייה ו־Whisper. הריצו את הפקודות בתיקיית Studio, בחרו **MiniCPM Live** ושאלו על צבע כפתור.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

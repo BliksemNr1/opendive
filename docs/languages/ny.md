@@ -128,19 +128,11 @@ Ikani makiyi mu **Settings → Connection** kapena m’malo a pulogalamu musanay
 
 Mukatsitsa mitundu, njira za m’kompyuta zimagwira ntchito popanda intaneti. Mu Ollama, Studio kapena Vercel, ikani Whisper yochokera ku khodi ya Studio kuti mugwiritse ntchito mawu. Mufunika Node.js 22.18+ kapena 24, CMake, C++, curl ndi tar. Kuyika kumatsitsa `base` wa zilankhulo zambiri (148 MB). Onjezani `--small` pa kukhazikitsa kuti mupeze 488 MB. Siyani seva ikuyenda, dinani **Refresh** ndikuona **Whisper ready**. Lamulo lodziwika molondola limagwira ntchito popanda mtundu wa zithunzi. Ngati Whisper ilibe chilankhulo chanu, lembani kapena sankhani mtundu womva chilankhulocho.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** imagwiritsa ntchito MiniCPM-o 4.5 m’kompyuta (pafupifupi 6.8 GB). Imalandira mawu ndi chithunzi pa sekondi iliyonse ngakhale mutakhala chete. Imayankha ndi zolemba. Kuti mudine kapena kulemba ndi mawu, gwiritsani ntchito mtundu wa zithunzi ndi Whisper. Yendetsani malamulo otsatirawa m’chikwatu cha Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

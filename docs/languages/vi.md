@@ -121,19 +121,11 @@ Dùng **Sign in** hoặc `codex login`. OpenDive giữ Codex sẵn sàng. Với 
 - **MonstarX Studio.** Nạp mô hình hỗ trợ ảnh trong Studio trên Mac hoặc Windows. Tắt chia sẻ mạng và dùng API cục bộ ở cổng `8080`. Trong OpenDive chọn **MonstarX Studio**, nhấn **Refresh** và lưu. Tắt **Memory Saver** trong Studio 0.6.0 nếu cần xử lý ảnh.
 - **Whisper.** Các lệnh dưới đây cần Node.js 22.18+ hoặc 24, CMake, bộ công cụ C++, curl và tar. Mô hình `base` đa ngôn ngữ 148 MB, thêm `--small` lúc thiết lập để tải mô hình 488 MB. Khởi động máy chủ, nhấn **Refresh** và tìm **Whisper ready**. Nếu bản chép lời khớp lệnh có sẵn, OpenDive bỏ qua ảnh và mô hình thị giác. Whisper có thể nghe nhầm và thực hiện lệnh, nên hãy sẵn sàng nhấn **Stop**.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Chạy các lệnh bên dưới trong thư mục mã nguồn Studio. Mô hình khoảng 6,8 GB. Chọn **MiniCPM Live** để hỏi về màn hình và nhận câu trả lời bằng văn bản. Mỗi giây nó gửi một đoạn âm thanh và một JPEG đến máy chủ cục bộ, kể cả khi im lặng. Muốn điều khiển máy, dùng mô hình thị giác và Whisper. **Stop** kết thúc phiên và giải phóng mô hình với `--memory-saver`. Nhấn <kbd>Ctrl</kbd> + <kbd>C</kbd> để dừng máy chủ.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

@@ -128,19 +128,11 @@
 
 ሞዴሎችን ካወረዱ በኋላ ያለ ኢንተርኔት ይሠራሉ። ከOllama፣ Studio ወይም Vercel ጋር ድምፅ ለመጨመር ከStudio ምንጭ Whisper ያስኪዱ። Node.js 22.18+ ወይም 24፣ CMake፣ C++፣ curl እና tar ያስፈልጋሉ። መጫኛው ባለብዙ ቋንቋ `base` (148 MB) ያወርዳል። 488 MB ሞዴል ለማግኘት `--small` ይጨምሩ። አገልጋዩን ክፍት ያድርጉ፣ **Refresh** ይጫኑና **Whisper ready** ይፈልጉ። በትክክል የታወቀ የአካባቢ ትዕዛዝ የምስል ሞዴልን አይጠራም።
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** በኮምፒውተርዎ ላይ MiniCPM-o 4.5 ያስኬዳል። ሞዴሉ ወደ 6.8 GB ነው። ጸጥታ ሳለም በሰከንድ አንድ ምስልና ድምፅ ይቀበላል፣ በጽሑፍም ይመልሳል። በድምፅ ለመጫንና ለመጻፍ የምስል ሞዴል ከWhisper ጋር ይምረጡ። በStudio ማኅደር ከታች ያሉትን ያስኪዱና የአዝራር ቀለም ይጠይቁ።
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

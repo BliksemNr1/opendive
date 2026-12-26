@@ -146,21 +146,13 @@ Descarrega els arxius del model primer. Els serveis locals funcionen separatment
 - **MonstarX Studio** — Al Mac o al Windows, carrega a MonstarX Studio un model que accepti imatges, com Qwen4 35B-A3B de 4 bits. Deixa desactivada la compartició per xarxa. Prem **Refresh** a l’OpenDive quan canviïs de model. A Studio 0.6.0, desactiva **Memory Saver** per enviar-hi imatges. `127.0.0.1:8080`
 - **Whisper** — Les ordres següents compilen whisper.cpp i baixen el model multilingüe `base` (148 MB). El model `small` ocupa 488 MB. Cal Node.js 22.18 o posterior, CMake, eines de C++, curl i tar. El servidor s’ha provat amb Apple Silicon. Les versions per a Windows i Linux encara necessiten més proves. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Deixa el servidor engegat. A **Settings → Connection**, tria Ollama, MonstarX Studio o Vercel AI Gateway i prem **Refresh**. Busca **Whisper ready**. Dona permís per al micròfon i prova una ordre de desplaçament. Si la transcripció coincideix amb una ordre integrada, l’OpenDive l’executa sense captura ni model d’imatge. `npm run setup:opensky -- whisper --small`
+Deixa el servidor engegat. A **Settings → Connection**, tria Ollama, MonstarX Studio o Vercel AI Gateway i prem **Refresh**. Busca **Whisper ready**. Dona permís per al micròfon i prova una ordre de desplaçament. Si la transcripció coincideix amb una ordre integrada, l’OpenDive l’executa sense captura ni model d’imatge. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Executa aquestes ordres des del repositori de Studio que has clonat. Els fitxers del model ocupen uns 6,8 GB. Tria **MiniCPM Live** i prem **Start listening**. El servidor rep un segon d’àudio i un JPEG cada vegada, també quan calles. Respon per escrit. **Stop** tanca la sessió i, amb **Memory Saver**, allibera el model de la memòria. Atura el servidor al terminal amb <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

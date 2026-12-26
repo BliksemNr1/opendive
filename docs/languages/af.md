@@ -128,19 +128,11 @@ Plak sleutels in **Settings → Connection** of stel die toepaslike omgewingsver
 
 Na die modelaflaaie kan die plaaslike roetes vanlyn werk. Vir stem met Ollama, Studio of Vercel, benodig die Studio-hulpprogram Node.js 22.18+ of 24, CMake, ’n C++-gereedskapsketting, curl en tar. Die onderstaande opstelling bou whisper.cpp en laai `base` (148 MB, meertalig) af. Kies `--small` voor jy die bediener begin as jy die model van 488 MB wil gebruik. Laat Whisper loop, klik **Refresh** en soek **Whisper ready**. ’n Herkende ingeboude opdrag slaan die beeldmodel oor. Waar Whisper nie jou gekose taal ken nie, tik of kies ’n versoenbare stemmodel.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** gebruik die plaaslike MiniCPM-o 4.5-bediener. Die model lê omtrent 6.8 GB op skyf. Dit ontvang elke sekonde ’n skermbeeld en klank, ook in stiltes, en antwoord met teks. Vir klikke of tik op grond van jou stem, kies ’n beeldmodel en Whisper. Begin die bediener met dié opdragte in die Studio-gids, kies **MiniCPM Live** en toets met “Watter kleur is die knoppie nou?”.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

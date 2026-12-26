@@ -168,10 +168,8 @@ Thanks to everyone who [contributes code](https://github.com/elreco/opendive/gra
 
 ## Credits
 
-OpenDive builds on [Opensky](https://github.com/saadkamal/opensky). The original measurements, benchmark inputs and engineering article come from that project. OpenDive's [illustrated demos](demo/showcase/README.md) use fictional data. [Recording credits](demo/README.md#credits).
+Saad Kamal and the original contributors provided the early benchmarks, test inputs and engineering article. See the [original copyright notice](LICENSE). OpenDive's [illustrated demos](demo/showcase/README.md) use fictional data. [Recording credits](demo/README.md#credits).
 
 ## License
 
 [MIT](LICENSE). Third-party software, model weights, media and hosted services have their own terms.
-
-Copyright 2026 Saad Kamal and Opensky contributors.
