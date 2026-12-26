@@ -17,7 +17,7 @@ on:
         description: Apple Silicon build host (Intel cross-build only during ARM capacity outages)
         type: choice
         options: [macos-15, macos-26, macos-15-intel, macos-26-intel]
-        default: macos-15
+        default: macos-26
       intel_runner:
         description: Intel image for the x64 Mac package
         type: choice
@@ -37,7 +37,7 @@ jobs:
         env:
           REQUEST: ${{ inputs.target || 'all' }}
           INTEL_RUNNER: ${{ inputs.intel_runner || 'macos-15-intel' }}
-          APPLE_RUNNER: ${{ inputs.apple_silicon_runner || 'macos-15' }}
+          APPLE_RUNNER: ${{ inputs.apple_silicon_runner || 'macos-26' }}
         run: |
           [[ "$APPLE_RUNNER" == macos-15 || "$APPLE_RUNNER" == macos-26 || "$APPLE_RUNNER" == macos-15-intel || "$APPLE_RUNNER" == macos-26-intel ]] || exit 1
           [[ "$INTEL_RUNNER" == macos-15-intel || "$INTEL_RUNNER" == macos-26-intel ]] || exit 1
@@ -111,6 +111,8 @@ jobs:
           cd dist
           "./$prefix.AppImage" --appimage-extract > /dev/null
           test -x squashfs-root/opendive
+          test -f squashfs-root/opendive.desktop
+          cmp ../packaging/linux/app.opendive.desktop.metainfo.xml squashfs-root/usr/share/metainfo/app.opendive.desktop.metainfo.xml
           tar -tzf "$prefix.tar.gz" > "$RUNNER_TEMP/files"
           grep '/resources/app.asar$' "$RUNNER_TEMP/files"
           manifest="latest-linux.yml"
