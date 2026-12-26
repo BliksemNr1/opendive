@@ -273,6 +273,21 @@ test("translateDocument supports live switching between languages and ignores ru
   assert.equal(dynamic.data, "OpenDive 1.11.6");
 });
 
+test("history summary uses singular step only for a one-step task", () => {
+  const summary = (locale, count) =>
+    translate(
+      locale,
+      count === 1 ? "{status} · {count} step" : "{status} · {count} steps",
+      { status: "Done", count },
+    );
+  assert.equal(summary("en", 0), "Done · 0 steps");
+  assert.equal(summary("en", 1), "Done · 1 step");
+  assert.equal(summary("en", 2), "Done · 2 steps");
+  assert.equal(summary("fr", 0), "Done · 0 étapes");
+  assert.equal(summary("fr", 1), "Done · 1 étape");
+  assert.equal(summary("fr", 2), "Done · 2 étapes");
+});
+
 test("all locale catalogs share identical keys and preserve interpolation placeholders", () => {
   const locales = ["zh-Hans", "zh-Hant", "ko", "fr"];
   const dicts = Object.fromEntries(

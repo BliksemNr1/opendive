@@ -511,6 +511,7 @@
   "{count} replanned": "{count} replanifiée(s)",
   "{count} skipped": "{count} ignorée(s)",
   "{count} tokens": "{count} jetons",
+  "{status} · {count} step": "{status} · {count} étape",
   "{status} · {count} steps": "{status} · {count} étapes",
   "{sent}/{total} sent": "{sent}/{total} envoyé(s)",
   " (incl. {ms} ms preparation and approval)": " (dont {ms} ms de préparation et validation)",

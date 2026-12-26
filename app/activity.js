@@ -224,10 +224,15 @@ function renderActivity({
     const header = line(
       row,
       "summary",
-      tr("{status} · {count} steps", {
-        status: tr(task.status),
-        count: task.steps.length,
-      }),
+      task.steps.length === 1
+        ? tr("{status} · {count} step", {
+            status: tr(task.status),
+            count: task.steps.length,
+          })
+        : tr("{status} · {count} steps", {
+            status: tr(task.status),
+            count: task.steps.length,
+          }),
     );
     line(header, "small", stats.join(" · "));
     for (const step of task.steps) {
