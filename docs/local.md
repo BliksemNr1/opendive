@@ -38,20 +38,30 @@ This applies to text in Ollama, MonstarX Studio, Vercel AI Gateway, OpenRouter A
 
 ## Add voice with Whisper
 
-I added two optional servers to the [Studio source tree](https://github.com/saadkamal/monstarx-studio/blob/main/docs/opensky.md). You can run either from a terminal without installing the Studio desktop app. They’re separate from the Studio 0.6.0 downloads. For the setup scripts you’ll need Node.js 22.18+ or 24, CMake, a C++ toolchain, curl and tar. I tested the builds on Apple silicon. The Windows and Linux helper builds still need testing on those platforms.
+MonstarX Studio ships two optional standalone servers in its [source tree](https://github.com/saadkamal/monstarx-studio). You can build either one without installing the desktop app. You’ll need Git, Node.js 22.18+ or 24, CMake, a C++ toolchain, curl and tar. The Windows and Linux builds are experimental.
+
+Clone the repository once. If you already have a checkout, open its directory instead.
 
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
 ```
 
-Setup builds whisper.cpp and downloads the multilingual `base` model (148 MB). If you already have `base.en`, stop the server, update the Studio checkout and rerun setup. The English-only file stays on disk. The updated helper uses the multilingual model on the next start.
+Studio maintains the setup commands alongside the server code. Run this in the Studio directory to **display** the commands for your checkout.
+
+```sh
+git --no-pager grep -h -A 5 "^### Whisper for voice commands" -- "docs/*.md"
+```
+
+Run the two displayed `npm run` commands in order. The first builds the server and downloads the model. The second starts Whisper on `127.0.0.1:8178`. Leave that terminal open. If the search returns nothing, check the standalone server guide linked under [Use the local API](https://github.com/saadkamal/monstarx-studio#use-the-local-api).
+
+The default is whisper.cpp with the multilingual `base` model (148 MB). If you already have `base.en`, stop the server, update the Studio checkout and rerun setup. The English-only file stays on disk. The updated helper uses the multilingual model on the next start.
+
+### Whisper small
 
 Start with `base` for faster transcription, especially on a CPU. If Whisper often mishears short commands, try `small` (488 MB). In the [12-command test](benchmarks/whisper.md), `small` matched 10 shortcuts and `base` matched 8. Your microphone, language and hardware can change the result.
 
-To switch, stop the server, run `npm run setup:opensky -- whisper --small`, then restart it with `npm run opensky -- whisper`. Repeat without `--small` to switch back.
+To switch, stop the server with Ctrl+C. Append `--small` to the setup command only, run it again and restart the server with the unchanged start command. Repeat without `--small` to switch back.
 
 Leave the server running. In OpenDive, choose **Settings → Connection** and select Ollama, MonstarX Studio, Vercel AI Gateway, DeepSeek API, TrustedRouter API or OpenAI-compatible API. For OpenRouter API, select a model without the **Voice input** label, such as a compatible Claude model. Models marked **Voice input** receive your audio directly. For ChatGPT, turn on **Use local Whisper for voice** under **Settings → Voice & language**. In **Connection**, click **Refresh** and look for **Whisper ready**. Set **Language** for short requests, or use **Automatic** for language detection. If Whisper has no language code for your choice, use text or a voice provider that understands it.
 
@@ -209,14 +219,13 @@ For **Brazilian Portuguese (PT-BR)**, one third-party Hugging Face example is [`
 
 MiniCPM-o 4.5 takes both microphone audio and images. It works on its own, without Whisper, Ollama or a second language model. MiniCPM Live answers in text. Its replies can’t click or type. You can still type [built-in commands](../README.md#local-commands) yourself.
 
-From the Studio checkout above, run these commands.
+Use the [Studio checkout and build tools](#add-voice-with-whisper) above. Skip the Whisper commands if you only need MiniCPM. In the Studio directory, display the commands for this server.
 
 ```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
+git --no-pager grep -h -A 5 "^### MiniCPM Live for questions" -- "docs/*.md"
 ```
 
-The model files total about 6.8 GB. Allow extra space for the build. For repeated sessions you can omit `--memory-saver` to keep the model loaded between connections. In a current source build of Studio, **Settings → Advanced → Opensky** also has Load and Unload controls for both servers. Choose one way to start each server.
+Run the two displayed `npm run` commands in order. The first builds the server and downloads about 6.8 GB of model files. Allow extra space for the build. The second starts the server on `127.0.0.1:9060`. Keep `--memory-saver` to release the model after each session or omit it to keep the model loaded between connections.
 
 Choose **MiniCPM Live** in OpenDive and start listening. Ask “What color is the button now?” as you switch windows. OpenDive sends one second of audio and one JPEG at a time, including during silence. **Stop** closes the session. In Memory Saver this releases the model. Stop the terminal server with Ctrl+C when you’re finished.
 

@@ -121,19 +121,11 @@
 - **MonstarX Studio.** โหลดโมเดลที่รับภาพบน Studio สำหรับ Mac หรือ Windows ปิดการแชร์ผ่านเครือข่าย และใช้ API บนเครื่องที่พอร์ต `8080` ใน OpenDive เลือก **MonstarX Studio** กด **Refresh** แล้วบันทึก Studio 0.6.0 ต้องปิด **Memory Saver** เมื่อใช้ภาพ
 - **Whisper.** คำสั่งด้านล่างใช้ Node.js 22.18+ หรือ 24, CMake, เครื่องมือ C++, curl และ tar โมเดลหลายภาษา `base` ขนาด 148 MB เติม `--small` ตอนตั้งค่าเพื่อรับรุ่น 488 MB เปิดเซิร์ฟเวอร์ กด **Refresh** แล้วดู **Whisper ready** ถ้าข้อความตรงกับคำสั่งในตัว แอปข้ามการจับภาพและเรียกโมเดลภาพ Whisper อาจฟังผิด ให้เตรียมกด **Stop**
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** ทำในโฟลเดอร์ซอร์สของ Studio ไฟล์โมเดลประมาณ 6.8 GB เลือก **MiniCPM Live** เพื่อถามเรื่องหน้าจอและรับคำตอบเป็นข้อความ แต่ละวินาทีส่งเสียงและ JPEG ไปยังเซิร์ฟเวอร์บนเครื่อง แม้กำลังเงียบ หากต้องการสั่งงานเดสก์ท็อปให้ใช้โมเดลภาพกับ Whisper **Stop** จบเซสชัน และปล่อยโมเดลเมื่อใช้ `--memory-saver` หยุดเซิร์ฟเวอร์ด้วย <kbd>Ctrl</kbd> + <kbd>C</kbd>
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

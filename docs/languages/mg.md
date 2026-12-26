@@ -128,19 +128,11 @@ Ampidiro ao amin’ny **Settings → Connection** ny lakile na ampiasao ny toetr
 
 Rehefa azo ireo modely dia miasa tsy misy aterineto. Ho an’ny feo ao amin’ny Ollama, Studio na Vercel, ampiasao ny Whisper avy amin’ny kaody Studio. Ilaina Node.js 22.18+ na 24, CMake, C++, curl sy tar. Alaina ny `base` amin’ny fiteny maro (148 MB). Ampio `--small` amin’ny fametrahana ho an’ny modely 488 MB. Avelao mandeha ny lohamilina, tsindrio **Refresh** ary jereo **Whisper ready**. Miasa tsy mandefa sary ny baiko eo an-toerana fantatra tsara. Raha tsy mahazo ny fiteninao i Whisper, manorata na fidio modely mahay azy.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** mampiasa MiniCPM-o 4.5 eo an-toerana (eo amin’ny 6.8 GB). Mandray feo sy sary isaky ny segondra na mangina aza ianao, ary mamaly an-tsoratra. Ho an’ny fanindriana sy fanoratana amin’ny feo dia ampiasao modely mahita sary sy Whisper. Alefaso ao amin’ny lahatahiry Studio ireto baiko manaraka ireto.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

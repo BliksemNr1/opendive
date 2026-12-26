@@ -121,19 +121,11 @@
 - **MonstarX Studio.** 喺 Mac 或 Windows 嘅 Studio 載入支援圖片嘅模型，關咗網絡共享，用連接埠 `8080` 嘅本機 API。跟住喺 OpenDive 揀 **MonstarX Studio**，撳 **Refresh** 同儲存。Studio 0.6.0 要關咗 **Memory Saver** 先睇到圖片。
 - **Whisper.** 下面嘅指令需要 Node.js 22.18+ 或 24、CMake、C++ 工具鏈、curl 同 tar。會下載 148 MB 嘅多語言 `base`，設定時加 `--small` 就下載 488 MB 嘅模型。開咗伺服器之後撳 **Refresh**，睇有冇 **Whisper ready**。聽寫文字啱啱好係內置指令，就唔使截圖同叫視覺模型。Whisper 有時會聽錯就即刻做咗，試嗰陣要預備撳 **Stop**。
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** 喺 Studio 原始碼資料夾執行下面嘅指令，模型大約 6.8 GB。喺 OpenDive 揀 **MiniCPM Live** 再問畫面，而佢會用文字答。一秒一段音訊加一張 JPEG 會傳畀本機伺服器，靜咗都照傳。想聲控桌面就用視覺模型加 Whisper。**Stop** 可以截斷連線，用 `--memory-saver` 仲會釋放模型。終端機撳 <kbd>Ctrl</kbd> + <kbd>C</kbd> 停伺服器。
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

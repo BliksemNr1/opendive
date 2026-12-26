@@ -44,16 +44,9 @@ I’d try Qwen3-VL 2B first. In my [seven-control test](latency.md#pointing-at-c
 
 ### Start Whisper
 
-Use Node.js 24, CMake, a C++ toolchain, curl and tar. The [Studio helper](https://github.com/saadkamal/monstarx-studio/blob/main/docs/opensky.md) runs independently of the Studio app. I tested this on Apple silicon. The Windows and Linux helper builds still need testing on those platforms.
+Follow the [Whisper setup instructions](local.md#add-voice-with-whisper) to build the standalone server and download the multilingual `base` model (148 MB). You can run the server independently of the Studio desktop app.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
-
-Setup builds whisper.cpp and downloads the multilingual `base` weights (148 MB). The default address is `127.0.0.1:8178`. If your server uses another port, set `OPENDIVE_WHISPER_PORT` for OpenDive too. If you see **Text only**, check the server and your language, then click **Refresh**. [More local setup help](local.md#add-voice-with-whisper)
+The default address is `127.0.0.1:8178`. If your server uses another port, set `OPENDIVE_WHISPER_PORT` for OpenDive too. If you see **Text only**, check the server and your language, then click **Refresh**. [More local setup help](local.md#add-voice-with-whisper)
 
 ## What happens during the pause?
 

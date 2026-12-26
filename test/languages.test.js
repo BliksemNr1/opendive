@@ -284,6 +284,8 @@ test("translated READMEs keep installation, provider and support details current
       "../linux.md#niri-and-sway",
       "MiniCPM",
       "Whisper",
+      "../local.md#add-voice-with-whisper",
+      "../local.md#minicpm-live",
       "../screenshots/permissions.png",
       "../commands.md",
       "../latency.md",

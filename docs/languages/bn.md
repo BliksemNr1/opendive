@@ -121,19 +121,11 @@ Mac-এ **Settings → Permissions → Microphone → Allow** চাপুন।
 - **MonstarX Studio.** Mac বা Windows-এ Studio-তে ছবি নিতে পারে এমন মডেল লোড করুন। নেটওয়ার্ক শেয়ারিং বন্ধ করে `8080` পোর্টে স্থানীয় API রাখুন। OpenDive-তে **MonstarX Studio** বেছে **Refresh** চাপুন ও সংরক্ষণ করুন। Studio 0.6.0-তে ছবির জন্য **Memory Saver** বন্ধ করুন।
 - **Whisper.** নিচের নির্দেশে Node.js 22.18+ বা 24, CMake, C++ টুল, curl ও tar লাগে। বহুভাষিক `base` 148 MB। সেটআপে `--small` যোগ করলে 488 MB মডেল আসে। সার্ভার চালু রেখে **Refresh** চাপুন ও **Whisper ready** দেখুন। লেখা অন্তর্নির্মিত নির্দেশের সঙ্গে মিললে পর্দার ছবি ও ভিশন মডেল বাদ যায়। ভুল শুনে কাজ হতে পারে, **Stop** চাপার জন্য প্রস্তুত থাকুন।
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Studio সোর্স ফোল্ডারে নিচের নির্দেশ চালান। মডেল প্রায় 6.8 GB। **MiniCPM Live** বেছে পর্দা সম্পর্কে প্রশ্ন করলে লেখা উত্তর পাবেন। নীরবতার মধ্যেও প্রতি সেকেন্ডে স্থানীয় সার্ভারে অডিও ও একটি JPEG যায়। ডেস্কটপ চালাতে ভিশন মডেল ও Whisper নিন। **Stop** সেশন বন্ধ করে, `--memory-saver` থাকলে মডেলও সরায়। সার্ভার থামান <kbd>Ctrl</kbd> + <kbd>C</kbd> দিয়ে।
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

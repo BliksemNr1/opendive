@@ -183,7 +183,7 @@ MiniCPM-o 4.5 received 16 kHz audio and a JPEG once a second. I used six eight-s
 | [Memory Saver](benchmarks/minicpm-saver.jsonl) | 4.85 s | 1.35 s | 6/6 | 9.89 GiB | 146 MiB |
 | [Memory Saver repeat](benchmarks/minicpm-saver-repeat.jsonl) | 4.30 s | 1.41 s | 6/6 | 10.10 GiB | 164 MiB |
 
-I sampled the server’s resident memory every 250 ms with `ps` and measured again 2.5 seconds after closing the connection. Samples can miss short peaks. These numbers exclude the desktop app and other processes. [How Studio’s Memory Saver works](https://github.com/saadkamal/monstarx-studio/blob/main/docs/opensky.md)
+I sampled the server’s resident memory every 250 ms with `ps` and measured again 2.5 seconds after closing the connection. Samples can miss short peaks. These numbers exclude the desktop app and other processes. [Using Memory Saver with MiniCPM Live](local.md#minicpm-live)
 
 ### Reproduce the local runs
 

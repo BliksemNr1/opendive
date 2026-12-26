@@ -128,19 +128,11 @@ Tyá bafungola na **Settings → Connection** to na ba-variables ya sistɛmɛ li
 
 Soki ozwi bamodelɛ, misala ya ordinatɛrɛ ekoki kosalema kozanga internet. Mpo na mongongo na Ollama, Studio to Vercel, salelá Whisper ya code ya Studio. Esɛngi Node.js 22.18+ to 24, CMake, C++, curl mpe tar. Kokɔtisa ezwaka `base` ya minɔkɔ mingi (148 MB). Bakisá `--small` na etinda ya kotya soki olingi 488 MB. Tiká serveur esala, finá **Refresh** mpe talá **Whisper ready**. Etinda ya ordinatɛrɛ oyo eyebani malamu esɛngaka modelɛ ya bililingi te. Soki Whisper eyebi monɔkɔ na yo te, komá to poná modelɛ ya mongongo oyo eyebi yango.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** esalelaka serveur MiniCPM-o 4.5 na ordinatɛrɛ (pene na 6.8 GB). Ezwaka mongongo mpe elilingi moko na segɔnde, ata ofandi kimya, mpe eyanolaka na makomi. Mpo na kofina to kokoma na mongongo, salelá modelɛ ya bililingi na Whisper. Bandisá mitindo oyo elandi na dosye ya Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

@@ -146,21 +146,13 @@
 - **MonstarX Studio** — На Mac або Windows завантажте в MonstarX Studio модель із підтримкою зображень, наприклад 4-бітну Qwen4 35B-A3B. Залиште мережевий доступ вимкненим. Після зміни моделі натисніть **Refresh** в OpenDive. У Studio 0.6.0 вимкніть **Memory Saver** для роботи із зображеннями. `127.0.0.1:8080`
 - **Whisper** — Наведені нижче команди збирають whisper.cpp і завантажують багатомовну модель `base` (148 МБ). Модель `small` займає 488 МБ. Потрібні Node.js 22.18 або новіший, CMake, інструменти C++, curl і tar. Сервер перевірено на Apple Silicon. Допоміжні сервери для Windows і Linux ще потрібно протестувати. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Залиште сервер працювати. У **Settings → Connection** виберіть Ollama, MonstarX Studio або Vercel AI Gateway та натисніть **Refresh**. Переконайтеся, що є напис **Whisper ready**. Дозвольте доступ до мікрофона й випробуйте прокручування. Якщо транскрипція відповідає вбудованій команді, OpenDive не робить знімок і не викликає модель із підтримкою зображень. `npm run setup:opensky -- whisper --small`
+Залиште сервер працювати. У **Settings → Connection** виберіть Ollama, MonstarX Studio або Vercel AI Gateway та натисніть **Refresh**. Переконайтеся, що є напис **Whisper ready**. Дозвольте доступ до мікрофона й випробуйте прокручування. Якщо транскрипція відповідає вбудованій команді, OpenDive не робить знімок і не викликає модель із підтримкою зображень. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Виконайте наведені нижче команди в клонованому репозиторії Studio. Файли моделі займають близько 6,8 ГБ. Виберіть **MiniCPM Live** і натисніть **Start listening**. Сервер отримує по секунді звуку та одному JPEG, навіть у тиші. Відповіді з’являються як текст. **Stop** завершує сеанс, а в режимі **Memory Saver** вивантажує модель із пам’яті. Зупиніть сервер у терміналі сполученням клавіш <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

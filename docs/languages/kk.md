@@ -121,19 +121,11 @@ ChatGPT үшін **Sign in** таңдаңыз немесе `codex login` оры�
 - **MonstarX Studio.** Mac не Windows жүйесіндегі Studio-да кескін қабылдайтын модельді жүктеңіз, желіге бөлісуді өшіріп, жергілікті API `8080` портын қалдырыңыз. OpenDive ішінен **MonstarX Studio** таңдап, **Refresh** басып, сақтаңыз. Studio 0.6.0 кескіндер үшін **Memory Saver** өшіруді қажет етеді.
 - **Whisper.** Төмендегі пәрмендерге Node.js 22.18+ немесе 24, CMake, C++ құралдары, curl және tar керек. Көптілді `base` моделі 148 МБ. Орнатуға `--small` қосқанда 488 МБ модель жүктеледі. Серверді іске қосып, **Refresh** басып, **Whisper ready** белгісін тексеріңіз. Дауыс мәтіні кіріктірілген пәрменге дәл келсе, экран кескіні мен көру моделі қолданылмайды. Қате танылған пәрмен іске қосылуы мүмкін, **Stop** басуға дайын болыңыз.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Келесі пәрмендерді Studio кодының бумасында орындаңыз. Модель шамамен 6,8 ГБ. OpenDive-де **MiniCPM Live** таңдасаңыз, өзгеріп тұрған экран туралы мәтіндік жауап аласыз. Әр секундта дыбыс пен JPEG жергілікті серверге жіберіледі, үнсіздік те кіреді. Әрекет жасауға көру моделі мен Whisper таңдаңыз. **Stop** сеансты аяқтайды, `--memory-saver` қосылғанда модельді босатады. Серверді <kbd>Ctrl</kbd> + <kbd>C</kbd> арқылы тоқтатыңыз.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

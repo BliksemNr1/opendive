@@ -128,19 +128,11 @@ Furtuu **Settings → Connection** keessatti galchaa ykn dura jijjiiramaa sirnaa
 
 Moodeelota buufattanii booda interneetii malee ni hojjetu. Ollama, Studio ykn Vercel irratti sagaleef Whisper koodii Studio keessaa fayyadamaa. Node.js 22.18+ ykn 24, CMake, C++, curl fi tar barbaachisu. Fe’iinsi `base` afaanota hedduu qabu (148 MB) buusa. 488 MB filachuuf fe’iinsa irratti `--small` dabalaa. Sarvarii banaa dhiisaa, **Refresh** tuquun **Whisper ready** mirkaneeffadhaa. Ajajni gabaabaan sirriitti beekame moodeela fakkii hin waamu. Whisper afaan keessan yoo hin qabne, barreessaa ykn moodeela sagalee afaanicha hubatu filadhaa.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** sarvarii MiniCPM-o 4.5 kompiitara keessan irratti fayyadama (gara 6.8 GB). Callistanii illee sekondii tokkoon tokkoon sagalee fi fakkii fudhata, barreeffamaan deebisa. Sagaleedhaan cuqaasuu fi barreessuuf moodeela fakkii fi Whisper fayyadamaa. Ajajoota itti aanan galmee Studio keessaa kaasaa.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

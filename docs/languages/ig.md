@@ -128,19 +128,11 @@ Tinye igodo na **Settings → Connection** ma ọ bụ n’ọnọdụ sistemụ
 
 Mgbe e budatara ụdị AI, ụzọ ndị dị n’ime kọmputa nwere ike ịrụ ọrụ n’enweghị ịntanetị. Iji tinye olu na Ollama, Studio ma ọ bụ Vercel, jiri Whisper sitere na koodu Studio. Ihe achọrọ bụ Node.js 22.18+ ma ọ bụ 24, CMake, C++, curl na tar. Ntinye na-ebudata `base` nwere ọtụtụ asụsụ (148 MB). Tinye `--small` na ntinye maka ụdị 488 MB. Hapụ sava ka ọ rụọ ọrụ, pịa **Refresh**, chọọ **Whisper ready**. Iwu ime kọmputa amata nke ọma anaghị agafe na ụdị onyonyo. Whisper a enweghị koodu Igbo. Dee okwu ma ọ bụ họrọ ụdị olu na-aghọta Igbo.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** na-eji sava MiniCPM-o 4.5 n’ime kọmputa (ihe dị ka 6.8 GB). Ọ na-enweta olu na otu onyonyo kwa sekọnd ọbụna mgbe ị gbachiri nkịtị. Ọ na-aza n’ederede. Iji olu pịa ma ọ bụ dee, jiri ụdị onyonyo na Whisper. Gbaa iwu ndị na-esonụ n’ime nchekwa Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

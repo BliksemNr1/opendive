@@ -128,19 +128,11 @@ Fa nsafoa no hyɛ **Settings → Connection** anaa hyɛ nsakrae a ɛsɛ ansa na 
 
 Sɛ wotwe AI no wie a, akwannu a ɛwɔ kɔmputa no so no tumi yɛ adwuma a intanɛt nni hɔ. Fa Whisper a efi Studio koodu no mu ka Ollama, Studio anaa Vercel ho ma nne. Ehia Node.js 22.18+ anaa 24, CMake, C++, curl ne tar. Ɛtwe `base` a ɛte kasa pii (148 MB). Fa `--small` ka nhyehyɛe no ho ma 488 MB. Ma server no nkɔ so nyɛ adwuma, mia **Refresh**, na hwɛ **Whisper ready**. Ahyɛde a wohu no pɛpɛɛpɛ nhia mfonini AI. Whisper yi nni Akan koodu. Twerɛ anaa paw nne AI a ɛte wo kasa.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** de MiniCPM-o 4.5 a ɛwɔ kɔmputa no so (bɛyɛ 6.8 GB) di dwuma. Egye nne ne mfonini baako simasin biara, sɛ woyɛ dinn mpo, na ɛde nkyerɛwee bua. Sɛ wopɛ sɛ wode nne mia bɔtn anaa wokyerɛw a, fa mfonini AI ne Whisper. Fa ahyɛde a edidi so no di dwuma wɔ Studio folda mu.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

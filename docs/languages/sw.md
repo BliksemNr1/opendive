@@ -128,19 +128,11 @@ Ingiza funguo kwenye **Settings → Connection** au weka thamani inayofaa katika
 
 Baada ya kupakua modeli, njia za ndani zinaweza kufanya kazi bila intaneti. Kwa sauti kupitia Ollama, Studio au Vercel, tumia Whisper kutoka kwenye msimbo wa Studio. Inahitaji Node.js 22.18+ au 24, CMake, zana za C++, curl na tar. Usakinishaji hupakua `base` ya lugha nyingi (MB 148). Kwa modeli ya MB 488, ongeza `--small` kwenye amri ya usakinishaji. Acha seva ifanye kazi, bonyeza **Refresh** na uangalie **Whisper ready**. Maneno yanapolingana na amri ya ndani, hakuna ombi kwa modeli ya picha. Ikiwa Whisper haitambui lugha uliyochagua, tumia maandishi au modeli ya sauti inayoielewa.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** hutumia seva ya ndani ya MiniCPM-o 4.5 (takriban GB 6.8 za modeli). Hupokea sauti na picha moja kila sekunde, hata ukiwa kimya, na hujibu kwa maandishi. Kwa kubofya au kuandika kwa sauti, tumia modeli ya picha na Whisper. Endesha amri hizi kwenye folda ya Studio, chagua **MiniCPM Live** na uliza rangi ya kitufe huku ukibadilisha madirisha.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

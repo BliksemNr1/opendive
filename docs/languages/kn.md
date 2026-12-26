@@ -121,19 +121,11 @@ Mac ನಲ್ಲಿ **Settings → Permissions → Microphone → Allow** ಆರ
 - **MonstarX Studio.** Mac ಅಥವಾ Windows Studio ನಲ್ಲಿ ಚಿತ್ರ ಸ್ವೀಕರಿಸುವ ಮಾದರಿಯನ್ನು ಲೋಡ್ ಮಾಡಿ. ನೆಟ್‌ವರ್ಕ್ ಹಂಚಿಕೆ ನಿಲ್ಲಿಸಿ ಸ್ಥಳೀಯ API ಪೋರ್ಟ್ `8080` ಇಡಿ. OpenDive ಯಲ್ಲಿ **MonstarX Studio** ಆರಿಸಿ, **Refresh** ಒತ್ತಿ ಉಳಿಸಿ. Studio 0.6.0 ನಲ್ಲಿ ಚಿತ್ರಕ್ಕೆ **Memory Saver** ನಿಲ್ಲಿಸಿ.
 - **Whisper.** ಕೆಳಗಿನ ಆದೇಶಗಳಿಗೆ Node.js 22.18+ ಅಥವಾ 24, CMake, C++ ಉಪಕರಣ, curl ಮತ್ತು tar ಬೇಕು. ಬಹುಭಾಷಾ `base` ಮಾದರಿ 148 MB. ಸೆಟಪ್‌ಗೆ `--small` ಸೇರಿಸಿದರೆ 488 MB ಮಾದರಿ ಸಿಗುತ್ತದೆ. ಸರ್ವರ್ ಚಲಾಯಿಸಿ **Refresh** ಒತ್ತಿ **Whisper ready** ಪರೀಕ್ಷಿಸಿ. ಪಠ್ಯ ಅಂತರ್ನಿರ್ಮಿತ ಆದೇಶಕ್ಕೆ ಹೊಂದಿದರೆ ತೆರೆಚಿತ್ರ ಹಾಗೂ ದೃಶ್ಯ ಮಾದರಿ ಬಿಟ್ಟುಬಿಡುತ್ತದೆ. Whisper ತಪ್ಪಾಗಿ ಕೇಳಬಹುದು, **Stop** ಒತ್ತಲು ಸಿದ್ಧವಿರಿ.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** Studio ಮೂಲ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಕೆಳಗಿನ ಆದೇಶ ಚಲಾಯಿಸಿ. ಮಾದರಿ ಸುಮಾರು 6.8 GB. **MiniCPM Live** ಆರಿಸಿ ತೆರೆಯ ಬಗ್ಗೆ ಪಠ್ಯ ಉತ್ತರ ಪಡೆಯಿರಿ. ಮೌನದಲ್ಲೂ ಪ್ರತಿ ಸೆಕೆಂಡಿಗೆ ಧ್ವನಿ ಮತ್ತು JPEG ಸ್ಥಳೀಯ ಸರ್ವರ್‌ಗೆ ಹೋಗುತ್ತವೆ. ಡೆಸ್ಕ್‌ಟಾಪ್ ಕೆಲಸಕ್ಕೆ ದೃಶ್ಯ ಮಾದರಿ ಮತ್ತು Whisper ಬಳಸಿ. **Stop** ಅಧಿವೇಶನ ಮುಗಿಸುತ್ತದೆ, `--memory-saver` ಇದ್ದರೆ ಮಾದರಿಯನ್ನು ಮೆಮೊರಿಯಿಂದ ತೆಗೆಯುತ್ತದೆ. <kbd>Ctrl</kbd> + <kbd>C</kbd> ಮೂಲಕ ಸರ್ವರ್ ನಿಲ್ಲಿಸಿ.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

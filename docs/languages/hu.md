@@ -146,21 +146,13 @@ Először töltse le a modellfájlokat. A helyi szolgáltatások külön működ
 - **MonstarX Studio** — Tölts be egy képeket kezelő modellt, például a 4 bites Qwen4 35B-A3B modellt a MonstarX Studióban Macen vagy Windowson. Hagyd kikapcsolva a hálózati megosztást. Modellváltáskor nyomd meg az OpenDive **Refresh** gombját. A Studio 0.6.0-ban képekhez kapcsold ki a **Memory Saver** módot. `127.0.0.1:8080`
 - **Whisper** — Az alábbi parancsok lefordítják a whisper.cpp-t, és letöltik a többnyelvű `base` modellt (148 MB). A `small` modell 488 MB-os. Szükséges a Node.js 22.18 vagy újabb verziója, a CMake, egy C++ eszközlánc, a curl és a tar. A kiszolgálót Apple Silicon gépen tesztelték. A segédszervereket Windowson és Linuxon még tesztelni kell. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Hagyd futni a kiszolgálót. A **Settings → Connection** menüben válaszd az Ollama, a MonstarX Studio vagy a Vercel AI Gateway lehetőséget, majd kattints a **Refresh** gombra. Várd meg a **Whisper ready** jelzést. Engedélyezd a mikrofont, és próbáld ki a görgetési parancsot. Ha az átirat beépített parancsnak felel meg, nincs szükség képernyőképre vagy képfeldolgozó modellre. `npm run setup:opensky -- whisper --small`
+Hagyd futni a kiszolgálót. A **Settings → Connection** menüben válaszd az Ollama, a MonstarX Studio vagy a Vercel AI Gateway lehetőséget, majd kattints a **Refresh** gombra. Várd meg a **Whisper ready** jelzést. Engedélyezd a mikrofont, és próbáld ki a görgetési parancsot. Ha az átirat beépített parancsnak felel meg, nincs szükség képernyőképre vagy képfeldolgozó modellre. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Futtasd az alábbi parancsokat a Studio klónozott tárolójában. A modellfájlok mérete körülbelül 6,8 GB. Válaszd a **MiniCPM Live** modellt, majd a **Start listening** gombot. A kiszolgáló másodpercenként kap hangot és egy JPEG-képet, csendben is. Szöveggel válaszol. A **Stop** lezárja a munkamenetet és **Memory Saver** módban eltávolítja a modellt a memóriából. A kiszolgáló leállításához használd a terminálban ezt a billentyűkombinációt: <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

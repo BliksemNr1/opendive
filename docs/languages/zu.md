@@ -128,19 +128,11 @@ Faka okhiye ku-**Settings → Connection** noma usethe amanani endawo ngaphambi 
 
 Ngemva kokulanda amamodeli, izindlela zasendaweni zisebenza ngaphandle kwe-inthanethi. Ukufaka izwi ku-Ollama, Studio noma Vercel, sebenzisa i-Whisper evela emthonjeni we-Studio. Kudingeka i-Node.js 22.18+ noma 24, CMake, C++, curl ne-tar. Ukusetha kulanda i-`base` yezilimi eziningi (148 MB). Engeza `--small` ekusetheni ukuze uthole imodeli engu-488 MB. Shiya iseva ivuliwe, cindezela **Refresh** ubheke **Whisper ready**. Umyalo oqashelwe ngokuqondile awudingi imodeli yezithombe. Uma ulimi lungatholakali ku-Whisper, thayipha noma ukhethe imodeli yezwi eluqondayo.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 I-**MiniCPM Live** isebenzisa i-MiniCPM-o 4.5 yasendaweni ecishe ibe ngu-6.8 GB. Ithola izwi nesithombe njalo ngomzuzwana nalapho uthule, bese iphendula ngombhalo. Ukuze uchofoze noma uthayiphe ngezwi, sebenzisa imodeli yezithombe ne-Whisper. Qalisa imiyalo elandelayo kufolda ye-Studio bese ubuza ngombala wenkinobho nge-**MiniCPM Live**.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

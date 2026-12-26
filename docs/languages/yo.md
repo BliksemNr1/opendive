@@ -128,19 +128,11 @@ Fi kọ́kọ́rọ́ sí **Settings → Connection** tàbí ṣètò àwọn on
 
 Lẹ́yìn ìgbàsílẹ̀ àwòṣe, wọ́n lè ṣiṣẹ́ láìsí ayélujára. Fún ohùn nínú Ollama, Studio tàbí Vercel, lo Whisper láti inú kóòdù Studio. Node.js 22.18+ tàbí 24, CMake, C++, curl àti tar ṣe pàtàkì. Ìfisílẹ̀ gba `base` èdè púpọ̀ (148 MB). Fi `--small` kún àṣẹ ìfisílẹ̀ fún 488 MB. Jẹ́ kí olupin ṣiṣẹ́, tẹ **Refresh**, wá **Whisper ready**. Àṣẹ inú kọ̀ǹpútà tí a mọ̀ dáadáa kò nílò àwòṣe àwòrán. Tí Whisper kò bá mọ èdè rẹ, kọ̀wé tàbí yan àwòṣe ohùn tó mọ̀ ọ́n.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** ń lo olupin MiniCPM-o 4.5 lórí kọ̀ǹpútà (nǹkan bí 6.8 GB). Ó ń gba ohùn àti àwòrán kan ní ìṣẹ́jú àáyá kọ̀ọ̀kan bí o tilẹ̀ dákẹ́. Ó ń dáhùn ní kíkọ. Fún títẹ bọ́tìnì tàbí kíkọ pẹ̀lú ohùn, lo àwòṣe àwòrán àti Whisper. Ṣiṣẹ́ àwọn àṣẹ tó tẹ̀lé nínú àpò fáìlì Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

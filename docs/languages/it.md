@@ -146,21 +146,13 @@ Prima scarica i file del modello. I servizi locali funzionano separatamente da O
 - **MonstarX Studio** — Su Mac o Windows, carica in MonstarX Studio un modello che accetta immagini, ad esempio Qwen4 35B-A3B a 4 bit. Lascia disattivata la condivisione di rete. Dopo aver cambiato modello, premi **Refresh** in OpenDive. In Studio 0.6.0, disattiva **Memory Saver** per usare le immagini. `127.0.0.1:8080`
 - **Whisper** — I comandi qui sotto compilano whisper.cpp e scaricano il modello multilingue `base` (148 MB). Il modello `small` occupa 488 MB. Servono Node.js 22.18 o successivo, CMake, una toolchain C++, curl e tar. Il server è stato provato su Apple Silicon. I server ausiliari per Windows e Linux richiedono ancora dei test. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Lascia il server in esecuzione. In **Settings → Connection** scegli Ollama, MonstarX Studio o Vercel AI Gateway e premi **Refresh**. Verifica che appaia **Whisper ready**. Autorizza il microfono e prova un comando di scorrimento. Se la trascrizione corrisponde a un comando integrato, OpenDive salta la schermata e il modello visivo. `npm run setup:opensky -- whisper --small`
+Lascia il server in esecuzione. In **Settings → Connection** scegli Ollama, MonstarX Studio o Vercel AI Gateway e premi **Refresh**. Verifica che appaia **Whisper ready**. Autorizza il microfono e prova un comando di scorrimento. Se la trascrizione corrisponde a un comando integrato, OpenDive salta la schermata e il modello visivo. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Esegui questi comandi nel repository di Studio che hai clonato. I file del modello occupano circa 6,8 GB. Seleziona **MiniCPM Live** e premi **Start listening**. Il server riceve un secondo di audio e un JPEG alla volta, anche quando non parli. Risponde in testo. **Stop** chiude la sessione e libera la memoria del modello in modalità **Memory Saver**. Arresta il server nel terminale con <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 

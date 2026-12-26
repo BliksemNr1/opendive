@@ -128,19 +128,11 @@
 
 تعمل الخيارات المحلية دون إنترنت بعد تنزيل النماذج. لإضافة الصوت إلى Ollama أو Studio أو Vercel استخدم خادم Whisper من مصدر Studio. يلزم Node.js 22.18+ أو 24 وCMake وأدوات C++ وcurl وtar. يثبّت الإعداد النموذج متعدد اللغات `base` بحجم 148 MB. أضف `--small` عند الإعداد لتنزيل نموذج 488 MB. اترك الخادم يعمل، واضغط **Refresh** وابحث عن **Whisper ready**. الأمر المحلي المطابق لا يُرسل إلى نموذج الرؤية. إذا لم يدعم Whisper لغتك، اكتب أو اختر نموذجًا صوتيًا يفهمها.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 يشغّل **MiniCPM Live** نموذج MiniCPM-o 4.5 محليًا بحجم يقارب 6.8 GB. يرسل صوتًا وصورة كل ثانية، حتى في الصمت، ويجيب بنص. للنقر والكتابة بواسطة الصوت اختر نموذج رؤية مع Whisper. نفّذ الأوامر التالية في مجلد Studio، ثم اسأل في **MiniCPM Live** عن لون زر أثناء تبديل النوافذ.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

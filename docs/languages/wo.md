@@ -128,19 +128,11 @@ Dugal caabi yi ci **Settings → Connection** walla ci variable yi laata ngay t�
 
 Bu nga yebbee model yi, mën nañu dox te internet amul. Ngir baat ci Ollama, Studio walla Vercel, jëfandikool Whisper bu nekk ci kóodu Studio. Soxla nga Node.js 22.18+ walla 24, CMake, C++, curl ak tar. Samp bi dafay yebbi `base` bu am làkk yu bari (148 MB). Dollil `--small` ci samp bi ngir model bu 488 MB. Bàyyil server bi mu dox, bës **Refresh** te seet **Whisper ready**. Ndigeel bu am ci ordinatër bi bu ñu xamee bu wóor du laaj modelu nataal. Whisper bii amul kóodu Wolof. Bindal walla tànn modelu baat bu dégg Wolof.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 **MiniCPM Live** dafay jëfandikoo server MiniCPM-o 4.5 ci ordinatër bi (lu tollu ci 6.8 GB). Dafay jot baat ak benn nataal saa su nekk doonte nga noppi, te dafay tontu ci mbind. Ngir bës walla bind ak baat, jëfandikool modelu nataal ak Whisper. Tambalil ndigeel yii ci dosiye Studio.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper) · [MiniCPM Live](../local.md#minicpm-live)
 

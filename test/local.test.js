@@ -13,6 +13,7 @@ const {
 } = require("../app/local-services");
 const LocalVision = require("../app/local-vision");
 const MiniCPM = require("../app/minicpm");
+const liveHealth = require("./fixtures/minicpm-health.json");
 
 const ok = (data) => ({ ok: true, json: async () => data });
 const studio = (vision = true) =>
@@ -25,8 +26,6 @@ const studio = (vision = true) =>
       },
     ],
   });
-const liveHealth = () =>
-  ok({ status: "ok", engine: "comni", opensky_local: true });
 const frame = "data:image/jpeg;base64,YWJj";
 
 test("Whisper health checks distinguish connection, timeout and readiness failures", async () => {
@@ -162,7 +161,7 @@ test("identify the running local service before sending input", async () => {
   const result = await discover("minicpm", async (url, req) => {
     requests.push(url);
     assert.equal(req.redirect, "error");
-    return liveHealth();
+    return ok(liveHealth);
   });
   assert.deepEqual(requests, ["http://127.0.0.1:9060/health"]);
   assert.equal(result.speech, true);
@@ -270,7 +269,7 @@ async function connected(getFrame) {
     null,
     { ...callbacks(events), frame: getFrame },
     Socket,
-    async () => liveHealth(),
+    async () => ok(liveHealth),
   );
   const ready = client.voiceReady();
   await tick();

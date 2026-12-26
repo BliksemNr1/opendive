@@ -121,19 +121,11 @@
 - **MonstarX Studio.** В Studio на Mac или Windows загрузите модель с поддержкой изображений, отключите сетевой доступ и оставьте локальный API на порту `8080`. В OpenDive выберите **MonstarX Studio**, нажмите **Refresh** и сохраните настройки. В Studio 0.6.0 для работы с изображениями отключите **Memory Saver**.
 - **Whisper.** Для команд ниже нужны Node.js 22.18+ или 24, CMake, инструменты C++, curl и tar. Многоязычная модель `base` занимает 148 МБ, параметр `--small` при установке скачивает модель на 488 МБ. Запустите сервер, нажмите **Refresh** и найдите **Whisper ready**. При совпадении расшифровки со встроенной командой не нужен снимок или вызов модели. Whisper может ослышаться, поэтому держите **Stop** под рукой.
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
 - **MiniCPM Live.** В каталоге исходников Studio выполните команды ниже. Размер модели около 6,8 ГБ. Выберите **MiniCPM Live**, чтобы спрашивать об экране и получать текстовые ответы. Каждую секунду локальный сервер получает звук и JPEG, включая паузы. Для управления рабочим столом используйте модель зрения с Whisper. **Stop** закрывает сеанс, а в режиме `--memory-saver` выгружает модель. Остановите сервер клавишами <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 [Ollama / Studio / Whisper / MiniCPM](../local.md) · [Whisper](../benchmarks/whisper.md)
 

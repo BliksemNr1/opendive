@@ -146,21 +146,13 @@ Nejdřív si stáhněte soubory modelu. Lokální služby fungují odděleně od
 - **MonstarX Studio** — Na Macu či ve Windows načtěte v MonstarX Studio model podporující obrázky, například čtyřbitový Qwen4 35B-A3B. Sdílení po síti nechte vypnuté a po změně modelu stiskněte v OpenDive **Refresh**. Pro obrázky vypněte ve Studiu 0.6.0 **Memory Saver**. `127.0.0.1:8080`
 - **Whisper** — Následující příkazy sestaví whisper.cpp a stáhnou vícejazyčný model `base` (148 MB). Model `small` má 488 MB. Potřebujete Node.js 22.18 nebo novější, CMake, nástroje pro C++, curl a tar. Server byl vyzkoušen na Apple Silicon. Pomocné servery pro Windows a Linux ještě vyžadují testování. `127.0.0.1:8178`
 
-```sh
-git clone https://github.com/saadkamal/monstarx-studio.git
-cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
-```
+[Whisper · `base` · 148 MB](../local.md#add-voice-with-whisper)
 
-Nechte server běžet. V **Settings → Connection** vyberte Ollama, MonstarX Studio nebo Vercel AI Gateway a stiskněte **Refresh**. Vyčkejte na **Whisper ready**. Povolte mikrofon a vyzkoušejte příkaz k posunu. Pokud přepis odpovídá vestavěnému příkazu, OpenDive přeskočí snímek obrazovky i obrazový model. `npm run setup:opensky -- whisper --small`
+Nechte server běžet. V **Settings → Connection** vyberte Ollama, MonstarX Studio nebo Vercel AI Gateway a stiskněte **Refresh**. Vyčkejte na **Whisper ready**. Povolte mikrofon a vyzkoušejte příkaz k posunu. Pokud přepis odpovídá vestavěnému příkazu, OpenDive přeskočí snímek obrazovky i obrazový model. [Whisper · `--small` · 488 MB](../local.md#whisper-small)
 
 - **MiniCPM Live** — Tyto příkazy spusťte v naklonovaném repozitáři Studia. Soubory modelu mají přibližně 6,8 GB. Vyberte **MiniCPM Live** a stiskněte **Start listening**. Server dostává jednu sekundu zvuku a jeden JPEG i při tichu. Odpovídá textem. **Stop** ukončí relaci a v režimu **Memory Saver** uvolní model z paměti. Server v terminálu ukončíte stiskem <kbd>Ctrl</kbd> + <kbd>C</kbd>. `127.0.0.1:9060`
 
-```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
-```
+[MiniCPM Live · `--memory-saver`](../local.md#minicpm-live)
 
 <a id="latency"></a>
 
