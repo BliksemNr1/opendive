@@ -19,6 +19,14 @@ Run `npm run results` from the project root. No API calls or model downloads. Ea
 - MiniCPM [initial](minicpm-start.jsonl), [warm](minicpm-warm.jsonl), [Memory Saver](minicpm-saver.jsonl) and [repeat](minicpm-saver-repeat.jsonl) share the same changing-circle test. Memory figures are KiB.
 - Original PNGs with [Qwen3-VL 2B](qwen3-vl-2b.jsonl), [4B](qwen3-vl-4b.jsonl), [8B](qwen3-vl-8b.jsonl), [Gemma 3 4B](gemma3-4b.jsonl) and [Studio Qwen4](studio-qwen4.jsonl). The [earlier 4B run](qwen3-vl-4b-repeat.jsonl) illustrates run-to-run variation.
 
+## Comparing local voice and model timings
+
+Copy the table below to report your own setup. Keep local transcription time separate from the model response time per step: they scale with different things, and mixing them makes reports hard to compare. Replace the fictional example row with your measurements, and write “not measured” instead of guessing when a value is unavailable. Do not include transcripts, keys, private app names or screenshots.
+
+| OS | CPU | Language | Speech model / checkpoint | Clip length | Provider / model | Warm-up | Samples | Local transcription | Model response per step | Steps | Total task time | Result |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Linux (fictional) | Example CPU (fictional) | English (fictional) | Example speech model (fictional) | 2 s (fictional) | Example provider / model (fictional) | 1 warm-up clip | 5 | 180 ms | 420 ms | 3 | 1.9 s | Completed; no missing effects (fictional) |
+
 ## Smaller screenshots
 
 I tried resizing each image and saving it as a JPEG at quality 78. Each run made seven separate requests. The tests ran at different times on a working Mac. These results don’t isolate the cost of resizing.

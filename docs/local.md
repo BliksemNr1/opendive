@@ -207,7 +207,7 @@ if __name__ == "__main__":
 2. Run `python parakeet-server.py`.
 3. In OpenDive, open **Settings → Connection**, select a provider that supports local Whisper transcription, click **Refresh** and wait for **Whisper ready**.
 
-Parakeet detects the spoken language internally and ignores OpenDive's **Language** selector. Measured with short commands after warm-up, the stock multilingual model ran in roughly **205 ms** median on Linux CPU (`sherpa-onnx 2.0.4`, synthetic voices) and **228–475 ms** on a Ryzen 5 5600G (`int8`, PT-BR clips). Your microphone, voice and CPU can change accuracy and speed.
+Parakeet detects the spoken language internally and ignores OpenDive's **Language** selector. Measured with short commands after warm-up, the stock multilingual model ran in roughly **205 ms** median on Linux CPU (`sherpa-onnx 2.0.4`, synthetic voices) and **228–475 ms** on a Ryzen 5 5600G (`int8`, PT-BR clips). Your microphone, voice and CPU can change accuracy and speed. When you measure your own setup, copy the [timing comparison template](benchmarks/README.md#comparing-local-voice-and-model-timings) so transcription and per-step model times stay separate.
 
 #### 4. Language-specific community fine-tunes (separate from the stock model)
 
